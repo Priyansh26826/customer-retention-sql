@@ -48,3 +48,9 @@ JOIN firsts f ON f.user_id = b.user_id
 JOIN sizes s ON s.cohort = f.cohort
 GROUP BY f.cohort, month_no, s.cohort_size
 ORDER BY f.cohort, month_no;
+
+-- Headline: 60-day repeat rate, Nov-Dec first-time buyers
+SELECT COUNT(*) AS buyers,
+  ROUND(100.0 * AVG(repeat_60d::INT), 1) AS repeat_60d_pct
+FROM first_orders
+WHERE order_date >= DATE '2019-11-01';
