@@ -1,0 +1,12 @@
+.read sql/01_load.sql
+.read sql/02_clean.sql
+.read sql/03_sessions.sql
+.read sql/04_funnel.sql
+.read sql/04b_weekday.sql
+.read sql/05_orders.sql
+.read sql/06_retention.sql
+.read sql/07_top_buyers.sql
+.read sql/08_drivers.sql
+.read sql/09_ab_test.sql
+.read sql/10_checks.sql
+.read sql/11_exports.sql
