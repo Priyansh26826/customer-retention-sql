@@ -23,6 +23,6 @@ A separate A/B test exercise (Cookie Cats mobile game): `sql/09_ab_test.sql`
 3. Create an empty `output` folder if there isn't one
 4. Run `duckdb shop.db -f run_all.sql`
 
-Data: [Cosmetics shop](LINK) and [Cookie Cats](LINK) on Kaggle
+Data: [Cosmetics shop](https://www.kaggle.com/datasets/mkechinov/ecommerce-events-history-in-cosmetics-shop) and [Cookie Cats](https://www.kaggle.com/datasets/mursideyarkin/mobile-games-ab-testing-cookie-cats) on Kaggle
 
 See `docs` for the memo, dashboard and data log.
