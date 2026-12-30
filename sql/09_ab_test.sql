@@ -35,3 +35,8 @@ SELECT ROUND(100 * (p40 - p30), 2) AS gap_points,
   ROUND(100 * ((p40 - p30) + 1.96 *
     sqrt(p30*(1-p30)/n30 + p40*(1-p40)/n40)), 2) AS ci_high
 FROM g;
+
+SELECT ROUND((COUNT(*) FILTER (WHERE version = 'gate_40')
+  - COUNT(*) FILTER (WHERE version = 'gate_30'))
+  / sqrt(COUNT(*)), 2) AS split_z
+FROM ab;
